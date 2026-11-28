@@ -54,7 +54,7 @@ Excel --> Jupyter Notebook (Extract --> Transform --> Load) --> PostgreSQL
 1. Клонировать репозиторий
 
 ```bash
-git clone <URL_РЕПОЗИТОРИЯ> hw-1
+git clone https://github.com/shdongok-stack/Data-Engineering-2026.git hw-1
 cd hw-1
 ```
 
